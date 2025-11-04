@@ -1,0 +1,14 @@
+keybind = shift+enter=text:\n
+theme = Monokai Pro Spectrum
+background-opacity = 0.8
+cursor-style = block_hollow
+window-height = 77
+window-width = 159
+window-position-x = 1920
+window-position-y = 9
+shell-integration = zsh
+macos-window-buttons = hidden
+macos-icon = retro
+font-size = 19
+window-padding-x = 2
+window-padding-y = 2
